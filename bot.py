@@ -76,7 +76,7 @@ class WeatherClient(discord.Client):
 
         embed = discord.Embed(
             title="🌤 Daily Weather Report",
-            description="\n".join(entries),
+            description="\n\n".join(entries),
             color=discord.Color.blue()
         )
         embed.set_footer(text="Powered by OpenWeather")
