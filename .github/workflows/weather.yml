@@ -4,8 +4,8 @@ on:
   workflow_dispatch:
 
   schedule:
-    # 12:37 UTC = 7:37 AM EST (expect it to actually start ~7:45-8:15)
-    - cron: '37 04 * * *'
+    # 05:01 UTC = 12:01 AM EST
+    - cron: '1 5 * * *'
 
 jobs:
   post-weather:
